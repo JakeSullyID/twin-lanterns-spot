@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — Spot the Difference</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AE%3C/text%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #10142b radial-gradient(1200px 700px at 50% 30%, #232a52 0%, #10142b 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  #stage {
+    width: min(1280px, 100vw);
+    aspect-ratio: 1280 / 720;
+    max-height: 100vh;
+    box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,214,140,.25);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #171c3a;
+  }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720" aria-label="Twin Lanterns spot the difference game"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
